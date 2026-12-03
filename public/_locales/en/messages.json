@@ -1,17 +1,17 @@
 {
   "extName": {
-    "message": "Nanobrowser"
+    "message": "PrivAgent"
   },
   "extDescription": {
     "message": "An AI agent that works in your browser, in a side panel beside the page"
   },
   "actionTitle": {
-    "message": "Open Nanobrowser"
+    "message": "Open PrivAgent"
   },
   "commandOpenPanel": {
-    "message": "Open the Nanobrowser panel"
+    "message": "Open the PrivAgent panel"
   },
   "menuAskAboutSelection": {
-    "message": "Ask Nanobrowser about this"
+    "message": "Ask PrivAgent about this"
   }
 }

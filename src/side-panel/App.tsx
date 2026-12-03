@@ -22,7 +22,6 @@ import { HistoryDrawer } from './History';
 import { Cards, containsCardNumber } from './Cards';
 import { NoticeCard } from './NoticeCard';
 import { WhatsNewCard, useWhatsNew } from './WhatsNewCard';
-import { RatingCard, ratingMovedOn, useRatingCard } from './RatingCard';
 import { TabBar } from './TabBar';
 import { QueueList, RunBar } from './RunControls';
 import type { MessageKey } from '@src/ui/i18n';
@@ -33,14 +32,13 @@ import type { SavedShortcut } from '@src/store/shortcuts';
 import { useShortcuts } from '@src/ui/shortcuts';
 import { AutoNotice } from '@src/ui/auto-notice';
 import { HistoryIcon, LogoMark, NewChatIcon, SettingsIcon } from '@src/ui/icons';
-import { websiteUrl } from '@src/ui/links';
+import { upstreamDocsUrl } from '@src/ui/links';
 
 const NO_PROVIDERS: ProviderConfig[] = [];
 const NO_KEYS: Record<string, string> = {};
 
 /** The starters a new conversation offers when no shortcut is pinned: a short label and the text it sends. */
 const STARTERS = [
-  { label: 'panel.starter.star', text: 'panel.starter.starText' },
   { label: 'panel.starter.summarize', text: 'panel.starter.summarizeText' },
   { label: 'panel.starter.news', text: 'panel.starter.newsText' },
 ] as const;
@@ -224,10 +222,8 @@ export function App() {
     void settingsStorage.set(s => ({ ...s, defaultModel: next.model, reasoning: next.reasoning }));
   };
   const active = isActive(state.status);
-  const ratingCard = useRatingCard(state.conversationId, state.startedAt, active, !!whatsNew);
-  /** Sends a command the user gave that starts a run; with the rating card showing, it is their Maybe later. */
+  /** Sends the user command that starts a run. */
   const startRun = (command: PanelCommand) => {
-    if (ratingCard) ratingMovedOn();
     client?.send(command);
   };
   const history = state.entries.filter(e => e.kind === 'user').map(e => (e as { text: string }).text);
@@ -364,11 +360,11 @@ export function App() {
         className={`flex items-center gap-1 border-b px-2 py-1.5 ${empty && state.loaded ? 'border-transparent' : 'border-nb-border/60'}`}>
         {/* The mark opens the website in a new tab. */}
         <a
-          href={websiteUrl('/', 'side-panel')}
+          href={upstreamDocsUrl}
           target="_blank"
           rel="noreferrer"
-          title={t('panel.website')}
-          aria-label={t('panel.website')}
+          title={'Nanobrowser documentation'}
+          aria-label={'Nanobrowser documentation'}
           className="ml-1 flex shrink-0 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-nb-accent">
           <LogoMark size={20} />
         </a>
@@ -514,9 +510,7 @@ export function App() {
         history={history}
         notice={
           <>
-            {/* The What's new card comes first; the notices below still show under it. The rating card waits for it (useRatingCard). */}
             {whatsNew ? <WhatsNewCard release={whatsNew} /> : null}
-            {ratingCard ? <RatingCard /> : null}
             {attachError ? (
               <p className="text-xs text-amber-700 dark:text-amber-300" role="alert">
                 {attachError}

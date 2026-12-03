@@ -13,7 +13,7 @@ import { MemorySection } from './MemorySection';
 import { DataSection } from './DataSection';
 import { AboutSection } from './AboutSection';
 import { Logo } from '@src/ui/icons';
-import { websiteUrl } from '@src/ui/links';
+import { upstreamDocsUrl } from '@src/ui/links';
 
 const SECTIONS: Array<{ id: string; label: MessageKey; render: () => JSX.Element }> = [
   { id: 'general', label: 'settings.nav.general', render: () => <GeneralSection /> },
@@ -69,7 +69,7 @@ export function App() {
                 {/* Help, a link to the website's help pages in a new tab, sits above About; it is not a section. */}
                 {s.id === 'about' ? (
                   <a
-                    href={websiteUrl('/docs', 'settings')}
+                    href={upstreamDocsUrl}
                     target="_blank"
                     rel="noreferrer"
                     className="rounded-lg px-3 py-2.5 text-left text-[15px] text-nb-fg/80 transition-colors hover:bg-nb-surface/60 hover:text-nb-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-nb-accent">

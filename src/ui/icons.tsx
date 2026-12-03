@@ -217,15 +217,11 @@ export function LogoMark({ size = 20, className = '' }: { size?: number; classNa
   return <img src="/icon-128.png" alt="" width={size} height={size} className={`shrink-0 ${className}`} />;
 }
 
-/** The brand's horizontal logo: the mark and "Nanobrowser". */
 export function Logo({ height = 28, className = '' }: { height?: number; className?: string }) {
   return (
-    <img
-      src="/brand/logo-horizontal.png"
-      alt="Nanobrowser"
-      height={height}
-      style={{ height, width: 'auto' }}
-      className={className}
-    />
+    <span className={`inline-flex items-center gap-2 font-semibold ${className}`} style={{ fontSize: height * 0.8 }}>
+      <LogoMark size={height} />
+      PrivAgent
+    </span>
   );
 }

@@ -1,0 +1,36 @@
+PrivAgent is based on Nanobrowser, licensed under Apache-2.0.
+The following upstream files were modified for PrivAgent branding:
+
+README.md
+entrypoints/offscreen/index.html
+entrypoints/options/index.html
+entrypoints/permission/index.html
+entrypoints/sidepanel/index.html
+entrypoints/welcome/index.html
+package.json
+public/_locales/en/messages.json
+public/_locales/zh_CN/messages.json
+public/_locales/zh_TW/messages.json
+public/icon-128.png
+public/icon-32.png
+src/agent/prompt.ts
+src/background/checks/languages.ts
+src/background/checks/optional-permissions.ts
+src/background/checks/panel-run.ts
+src/background/checks/upgrade.ts
+src/background/checks/voice.ts
+src/background/checks/welcome.ts
+src/extension/index.ts
+src/extension/notify.ts
+src/llm/providers.ts
+src/options/AboutSection.tsx
+src/options/App.tsx
+src/side-panel/App.tsx
+src/ui/icons.tsx
+src/ui/links.ts
+src/ui/locales/en.json
+src/ui/locales/zh_CN.json
+src/ui/locales/zh_TW.json
+src/agent/loop.ts
+src/llm/__tests__/providers.test.ts
+src/side-panel/__tests__/cards.test.tsx

@@ -1,13 +1,9 @@
 {
-  "name": "nanobrowser",
+  "name": "privagent",
   "version": "0.3.0",
   "private": true,
-  "description": "AI web automation Chrome extension",
+  "description": "PrivAgent browser automation extension for SIH26171",
   "license": "Apache-2.0",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/nanobrowser/nanobrowser.git"
-  },
   "type": "module",
   "scripts": {
     "postinstall": "wxt prepare",
