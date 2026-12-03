@@ -12,6 +12,7 @@ export interface NanoDB extends DBSchema {
   shortcuts: { key: string; value: StoredShortcut };
 }
 
+// Keep the original name so installed copies retain their existing data.
 export const DB_NAME = 'nanobrowser';
 export const DB_VERSION = 1;
 

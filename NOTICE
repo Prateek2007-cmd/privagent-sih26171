@@ -49,3 +49,8 @@ src/options/PrivacyCard.tsx
 src/side-panel/state.ts
 src/store/types.ts
 src/ui/protocol.ts
+AGENTS.md
+src/store/shortcuts.ts
+src/store/__tests__/shortcuts.test.ts
+src/store/db.ts
+src/ui/index.css

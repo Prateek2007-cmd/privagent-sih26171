@@ -28,7 +28,7 @@ const full: Shortcut = {
 };
 
 describe('SKILL.md', () => {
-  it('writes the Agent Skills shape with the Nanobrowser fields under metadata', () => {
+  it('writes the Agent Skills shape with the PrivAgent fields under metadata', () => {
     expect(toSkillMd(full)).toBe(
       [
         '---',
@@ -37,7 +37,7 @@ describe('SKILL.md', () => {
         'disable-model-invocation: true',
         'user-invocable: true',
         'metadata:',
-        '  nanobrowser:',
+        '  privagent:',
         '    start-url: https://www.concursolutions.com/',
         '    mode: ask',
         '    provider: p1',
@@ -69,7 +69,7 @@ describe('SKILL.md', () => {
     expect(parseSkillMd(toSkillMd({ ...tricky, description: 'true' }))?.description).toBe('true');
   });
 
-  it('reads comments, single quotes and a full example', () => {
+  it('reads legacy Nanobrowser metadata, comments and single quotes', () => {
     const md = [
       '---',
       'name: expense-report',
