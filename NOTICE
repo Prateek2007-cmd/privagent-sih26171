@@ -36,3 +36,16 @@ src/llm/__tests__/providers.test.ts
 src/side-panel/__tests__/cards.test.tsx
 src/extension/bindings.ts
 src/extension/selection.ts
+.github/FUNDING.yml
+.github/ISSUE_TEMPLATE/bug_report.yml
+.github/ISSUE_TEMPLATE/config.yml
+.github/ISSUE_TEMPLATE/feature_request.yml
+CONTRIBUTING.md
+PRIVACY.md
+SECURITY.md
+src/agent/export.ts
+src/extension/run-manager.ts
+src/options/PrivacyCard.tsx
+src/side-panel/state.ts
+src/store/types.ts
+src/ui/protocol.ts

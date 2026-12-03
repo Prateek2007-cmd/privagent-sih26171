@@ -843,7 +843,7 @@ export class RunManager {
     }
     if (command.mode !== conversation.mode) await this.#setMode(conversationId, command.mode);
     const { files, warnings } = await this.#takeAttachments(conversationId, conversation, command.attachments);
-    // Quotes from "Ask Nanobrowser about this" go with the message, as page text.
+    // Quotes from "Ask PrivAgent about this" go with the message, as page text.
     const quotes = command.context.flatMap(c =>
       c.kind === 'selection'
         ? [{ type: 'selection' as const, text: c.text.slice(0, 20_000), url: c.url, title: c.title }]
@@ -982,7 +982,7 @@ export class RunManager {
       this.journal.direct(connection.conversationId, connection.sink, { type: 'selection', ...s });
   }
 
-  /** "Ask Nanobrowser about this": the selection becomes a quote chip in the tab's panel. */
+  /** "Ask PrivAgent about this": the selection becomes a quote chip in the tab's panel. */
   addSelection(tabId: number, selection: { text: string; url: string; title: string }): void {
     const open = [...this.connections].filter(c => c.tabId === tabId);
     if (!open.length) {

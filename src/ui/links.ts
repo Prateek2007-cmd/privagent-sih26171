@@ -1,2 +1,1 @@
-/** Upstream documentation for the browser extension PrivAgent builds on. */
-export const upstreamDocsUrl = 'https://nanobrowser.ai/docs';
+export const privAgentDocsUrl = 'https://github.com/Prateek2007-cmd/privagent-sih26171#readme';

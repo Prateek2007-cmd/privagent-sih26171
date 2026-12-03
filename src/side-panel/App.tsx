@@ -32,7 +32,7 @@ import type { SavedShortcut } from '@src/store/shortcuts';
 import { useShortcuts } from '@src/ui/shortcuts';
 import { AutoNotice } from '@src/ui/auto-notice';
 import { HistoryIcon, LogoMark, NewChatIcon, SettingsIcon } from '@src/ui/icons';
-import { upstreamDocsUrl } from '@src/ui/links';
+import { privAgentDocsUrl } from '@src/ui/links';
 
 const NO_PROVIDERS: ProviderConfig[] = [];
 const NO_KEYS: Record<string, string> = {};
@@ -360,11 +360,11 @@ export function App() {
         className={`flex items-center gap-1 border-b px-2 py-1.5 ${empty && state.loaded ? 'border-transparent' : 'border-nb-border/60'}`}>
         {/* The mark opens the website in a new tab. */}
         <a
-          href={upstreamDocsUrl}
+          href={privAgentDocsUrl}
           target="_blank"
           rel="noreferrer"
-          title={'Nanobrowser documentation'}
-          aria-label={'Nanobrowser documentation'}
+          title={'PrivAgent documentation'}
+          aria-label={'PrivAgent documentation'}
           className="ml-1 flex shrink-0 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-nb-accent">
           <LogoMark size={20} />
         </a>

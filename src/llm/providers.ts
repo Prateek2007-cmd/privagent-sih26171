@@ -219,7 +219,12 @@ export function createModel(spec: ModelSpec, options: CreateModelOptions = {}): 
         apiKey: apiKey || kind,
         baseURL: openAICompatibleBaseUrl(kind, spec.baseUrl),
         ...(kind === 'openrouter'
-          ? { headers: { 'HTTP-Referer': 'https://github.com/nanobrowser/nanobrowser', 'X-Title': 'PrivAgent' } }
+          ? {
+              headers: {
+                'HTTP-Referer': 'https://github.com/Prateek2007-cmd/privagent-sih26171',
+                'X-Title': 'PrivAgent',
+              },
+            }
           : {}),
         // OpenRouter reports a request's cost in its usage when asked.
         fetch: accounting?.fetch ?? fetch,
