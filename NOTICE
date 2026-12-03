@@ -34,3 +34,5 @@ src/ui/locales/zh_TW.json
 src/agent/loop.ts
 src/llm/__tests__/providers.test.ts
 src/side-panel/__tests__/cards.test.tsx
+src/extension/bindings.ts
+src/extension/selection.ts
