@@ -2,7 +2,7 @@
 
 PrivAgent is a browser automation extension prototype for Smart India Hackathon 2026 problem statement SIH26171, On-device Visual Perception for Light-weight Browser Agents.
 
-The project builds on [Nanobrowser](https://github.com/nanobrowser/nanobrowser). This revision adds the PrivAgent identity to the Chrome and Edge extension. On-device visual detection and redaction are planned for the SIH prototype.
+
 
 ## Build
 
